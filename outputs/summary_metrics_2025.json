@@ -1,0 +1,17 @@
+{
+  "period": "Full Year 2025 (Jan 1 \u2013 Dec 31, 2025)",
+  "total_sales_inr": 40499892.73,
+  "total_profit_inr": 1308182.14,
+  "profit_margin_pct": 3.2301,
+  "orders": 2800,
+  "average_order_value_inr": 14464.25,
+  "sales_growth_pct": 8.8528,
+  "comparison_label": "vs 2024",
+  "insights": {
+    "takeaway": "**\u20b940.50M** in sales (+8.9% vs 2024) earning **\u20b91.31M** (3.23% margin) across **2,800** orders. **Copiers** drives top revenue (\u20b912.01M), while **Machines** loses the most (-\u20b9308K). Fastest-growing state: **Telangana** (+42.0% YoY).",
+    "monthly_title": "Sales peaked in Mar 2025 (\u20b94.62M) and Oct 2025 (\u20b94.58M); Sep 2025 was weakest (\u20b92.50M)",
+    "category_title": "Technology leads sales (64%), while Machines, Bookcases, Tables lose money (-\u20b9534K)",
+    "state_title": "Telangana leads YoY growth (+42.0%); Maharashtra & Karnataka drive 28% of sales",
+    "city_title": "Delhi leads profit (\u20b9212K), while Patna loses the most (-\u20b984.0K)"
+  }
+}

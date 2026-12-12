@@ -1,0 +1,46 @@
+city,state,region,latitude,longitude
+Mumbai,Maharashtra,West,19.08,72.88
+Pune,Maharashtra,West,18.52,73.86
+Nagpur,Maharashtra,West,21.15,79.09
+Nashik,Maharashtra,West,20.0,73.79
+Delhi,Delhi,North,28.61,77.21
+Gurugram,Haryana,North,28.46,77.03
+Faridabad,Haryana,North,28.41,77.32
+Noida,Uttar Pradesh,North,28.54,77.39
+Lucknow,Uttar Pradesh,North,26.85,80.95
+Kanpur,Uttar Pradesh,North,26.45,80.33
+Varanasi,Uttar Pradesh,North,25.32,82.97
+Agra,Uttar Pradesh,North,27.18,78.01
+Jaipur,Rajasthan,North,26.91,75.79
+Udaipur,Rajasthan,North,24.59,73.71
+Chandigarh,Chandigarh,North,30.73,76.78
+Ludhiana,Punjab,North,30.9,75.86
+Amritsar,Punjab,North,31.63,74.87
+Dehradun,Uttarakhand,North,30.32,78.03
+Bengaluru,Karnataka,South,12.97,77.59
+Mysuru,Karnataka,South,12.3,76.64
+Mangaluru,Karnataka,South,12.91,74.86
+Chennai,Tamil Nadu,South,13.08,80.27
+Coimbatore,Tamil Nadu,South,11.02,76.96
+Madurai,Tamil Nadu,South,9.93,78.12
+Hyderabad,Telangana,South,17.39,78.49
+Warangal,Telangana,South,17.97,79.59
+Visakhapatnam,Andhra Pradesh,South,17.69,83.22
+Vijayawada,Andhra Pradesh,South,16.51,80.65
+Kochi,Kerala,South,9.93,76.27
+Thiruvananthapuram,Kerala,South,8.52,76.94
+Kozhikode,Kerala,South,11.26,75.78
+Panaji,Goa,West,15.49,73.83
+Ahmedabad,Gujarat,West,23.02,72.57
+Surat,Gujarat,West,21.17,72.83
+Vadodara,Gujarat,West,22.31,73.18
+Rajkot,Gujarat,West,22.3,70.8
+Indore,Madhya Pradesh,Central,22.72,75.86
+Bhopal,Madhya Pradesh,Central,23.26,77.41
+Raipur,Chhattisgarh,Central,21.25,81.63
+Kolkata,West Bengal,East,22.57,88.36
+Siliguri,West Bengal,East,26.73,88.4
+Patna,Bihar,East,25.59,85.14
+Ranchi,Jharkhand,East,23.34,85.31
+Bhubaneswar,Odisha,East,20.3,85.82
+Guwahati,Assam,North-East,26.14,91.74
